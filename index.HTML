@@ -299,8 +299,7 @@
                 if (speed > 2) {
                     colorAttr.array[i3] += (1.0 - colorAttr.array[i3]) * 0.1; // Flash red/white
                 } else {
-                    // Slowly drift back to original colors isn't efficient here without original storage, 
-                    // so we just let them stay or reset in shapes. For now, simple enough.
+                    
                 }
             }
             posAttr.needsUpdate = true;
